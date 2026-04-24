@@ -5,7 +5,7 @@
         static void Main(string[] args)
         {
             var input = "";
-            Console.WriteLine("ДЗ номер 1");
+            Console.WriteLine("ДЗ номер 2");
             while (true)
             {
                 Console.Write("\n\nВведите число от 1 до 4 для выбора задачи ( exit - закончить процесс) : ");
